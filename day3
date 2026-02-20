@@ -1,0 +1,79 @@
+1. Print numbers in descending order from 10 to 1 using looping statement
+  package assignment;
+
+public class day3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		        for(int i = 10; i >= 1; i--) {
+		            System.out.print(i + " ");
+		        }
+		    
+	}
+
+}
+
+  10 9 8 7 6 5 4 3 2 1 
+    
+2. Perform the following:
+       a. Get the input from user like add,sub,div
+       b. Based on the input perform the mathematical operation using any conditional statement
+   package assignment;
+
+import java.util.Scanner;
+
+public class controlassign {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter first number:");
+        double num1 = sc.nextDouble();
+
+        System.out.println("Enter second number:");
+        double num2 = sc.nextDouble();
+
+        System.out.println("Enter operation (add, sub, div):");
+        String operation = sc.next();
+
+        if (operation.equals("add")) {
+            System.out.println("Result: " + (num1 + num2));
+        } 
+        else if (operation.equals("sub")) {
+            System.out.println("Result: " + (num1 - num2));
+        } 
+        else if (operation.equals("div")) {
+            if (num2 != 0) {
+                System.out.println("Result: " + (num1 / num2));
+            } else {
+                System.out.println("Division by zero is not allowed.");
+            }
+        } 
+        else {
+            System.out.println("Invalid operation!");
+        }
+
+        sc.close();
+    }
+
+	}
+Enter first number:
+15
+Enter second number:
+25
+Enter operation (add, sub, div):
+add
+Result: 40.0
+
+
+
+
+
+
+
+
+
